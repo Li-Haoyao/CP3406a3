@@ -1,0 +1,866 @@
+[
+  {
+    "id": "basics-1",
+    "topicId": "basics",
+    "difficulty": "FOUNDATION",
+    "prompt": "What does this code print?",
+    "promptZh": "这段代码输出什么？",
+    "code": "int a = 7; int b = 2;\ncout << a / b;",
+    "options": [
+      "3",
+      "3.5",
+      "4",
+      "2"
+    ],
+    "optionsZh": [
+      "3",
+      "3.5",
+      "4",
+      "2"
+    ],
+    "correctIndex": 0,
+    "explanation": "Both operands are integers, so the fractional part is discarded.",
+    "explanationZh": "两个操作数都是整数，整数除法会舍去小数部分。",
+    "expectedOutput": "3"
+  },
+  {
+    "id": "basics-2",
+    "topicId": "basics",
+    "difficulty": "FOUNDATION",
+    "prompt": "What does this code print?",
+    "promptZh": "这段代码输出什么？",
+    "code": "int x = 4;\nx += 3;\ncout << x;",
+    "options": [
+      "4",
+      "3",
+      "7",
+      "12"
+    ],
+    "optionsZh": [
+      "4",
+      "3",
+      "7",
+      "12"
+    ],
+    "correctIndex": 2,
+    "explanation": "The compound assignment adds 3 to the original value 4.",
+    "explanationZh": "复合赋值把原值4增加3。",
+    "expectedOutput": "7"
+  },
+  {
+    "id": "basics-3",
+    "topicId": "basics",
+    "difficulty": "FOUNDATION",
+    "prompt": "Which declaration creates an integer initialised to 5?",
+    "promptZh": "哪个声明创建初值为5的整数？",
+    "code": "",
+    "options": [
+      "int score = 5;",
+      "double score = 5;",
+      "string score = \"5\";",
+      "bool score = true;"
+    ],
+    "optionsZh": [
+      "int score = 5;",
+      "double score = 5;",
+      "string score = \"5\";",
+      "bool score = true;"
+    ],
+    "correctIndex": 0,
+    "explanation": "int is the integer type. Initialising the variable gives it a known value.",
+    "explanationZh": "int是整数类型，初始化后变量拥有明确的值。",
+    "expectedOutput": null
+  },
+  {
+    "id": "basics-4",
+    "topicId": "basics",
+    "difficulty": "FOUNDATION",
+    "prompt": "What does this code print?",
+    "promptZh": "这段代码输出什么？",
+    "code": "cout << (2 + 3) * 4;",
+    "options": [
+      "14",
+      "20",
+      "24",
+      "9"
+    ],
+    "optionsZh": [
+      "14",
+      "20",
+      "24",
+      "9"
+    ],
+    "correctIndex": 1,
+    "explanation": "Parentheses evaluate 2 + 3 first. The result 5 is multiplied by 4.",
+    "explanationZh": "先计算括号中的2+3，再将5乘以4。",
+    "expectedOutput": "20"
+  },
+  {
+    "id": "basics-5",
+    "topicId": "basics",
+    "difficulty": "INTERMEDIATE",
+    "prompt": "What does this code print?",
+    "promptZh": "这段代码输出什么？",
+    "code": "double value = 7.0 / 2;\ncout << value;",
+    "options": [
+      "3",
+      "3.5",
+      "4",
+      "7.2"
+    ],
+    "optionsZh": [
+      "3",
+      "3.5",
+      "4",
+      "7.2"
+    ],
+    "correctIndex": 1,
+    "explanation": "The double operand makes this floating-point division.",
+    "explanationZh": "double操作数使运算使用浮点除法。",
+    "expectedOutput": "3.5"
+  },
+  {
+    "id": "basics-6",
+    "topicId": "basics",
+    "difficulty": "INTERMEDIATE",
+    "prompt": "Which expression compares two values for equality?",
+    "promptZh": "哪个表达式比较两个值是否相等？",
+    "code": "int a = 3; int b = 3;",
+    "options": [
+      "a = b",
+      "a == b",
+      "a += b",
+      "a != b"
+    ],
+    "optionsZh": [
+      "a = b",
+      "a == b",
+      "a += b",
+      "a != b"
+    ],
+    "correctIndex": 1,
+    "explanation": "== compares values. A single = performs assignment.",
+    "explanationZh": "==用于比较，单个=用于赋值。",
+    "expectedOutput": null
+  },
+  {
+    "id": "control-1",
+    "topicId": "control",
+    "difficulty": "FOUNDATION",
+    "prompt": "What does this code print?",
+    "promptZh": "这段代码输出什么？",
+    "code": "int x = 8;\nif (x % 2 == 0) cout << \"even\";\nelse cout << \"odd\";",
+    "options": [
+      "even",
+      "odd",
+      "8",
+      "0"
+    ],
+    "optionsZh": [
+      "even",
+      "odd",
+      "8",
+      "0"
+    ],
+    "correctIndex": 0,
+    "explanation": "8 has a remainder of zero when divided by 2, so the first branch runs.",
+    "explanationZh": "8除以2余数为0，因此执行第一个分支。",
+    "expectedOutput": "even"
+  },
+  {
+    "id": "control-2",
+    "topicId": "control",
+    "difficulty": "FOUNDATION",
+    "prompt": "What does this code print?",
+    "promptZh": "这段代码输出什么？",
+    "code": "for (int i = 1; i < 5; ++i) {\n    cout << i;\n}",
+    "options": [
+      "12345",
+      "1234",
+      "01234",
+      "2345"
+    ],
+    "optionsZh": [
+      "12345",
+      "1234",
+      "01234",
+      "2345"
+    ],
+    "correctIndex": 1,
+    "explanation": "i takes the values 1, 2, 3 and 4. The condition fails at 5.",
+    "explanationZh": "i依次为1、2、3、4，变为5时条件不成立。",
+    "expectedOutput": "1234"
+  },
+  {
+    "id": "control-3",
+    "topicId": "control",
+    "difficulty": "FOUNDATION",
+    "prompt": "What does this code print?",
+    "promptZh": "这段代码输出什么？",
+    "code": "int total = 0;\nfor (int i = 1; i <= 3; ++i) total += i;\ncout << total;",
+    "options": [
+      "3",
+      "5",
+      "6",
+      "7"
+    ],
+    "optionsZh": [
+      "3",
+      "5",
+      "6",
+      "7"
+    ],
+    "correctIndex": 2,
+    "explanation": "The loop adds 1 + 2 + 3.",
+    "explanationZh": "循环计算1+2+3。",
+    "expectedOutput": "6"
+  },
+  {
+    "id": "control-4",
+    "topicId": "control",
+    "difficulty": "FOUNDATION",
+    "prompt": "What does break do inside a loop?",
+    "promptZh": "循环中的break有什么作用？",
+    "code": "",
+    "options": [
+      "Exit the nearest loop",
+      "Skip only the current iteration",
+      "Restart the program",
+      "Increment the counter"
+    ],
+    "optionsZh": [
+      "退出最近的循环",
+      "仅跳过本次迭代",
+      "重新启动程序",
+      "增加计数器"
+    ],
+    "correctIndex": 0,
+    "explanation": "break exits the nearest enclosing loop. continue skips to the next iteration.",
+    "explanationZh": "break退出最近的外层循环，continue则进入下一次迭代。",
+    "expectedOutput": null
+  },
+  {
+    "id": "control-5",
+    "topicId": "control",
+    "difficulty": "INTERMEDIATE",
+    "prompt": "What does this code print?",
+    "promptZh": "这段代码输出什么？",
+    "code": "for (int i = 1; i <= 4; ++i) {\n    if (i == 2) continue;\n    cout << i;\n}",
+    "options": [
+      "1234",
+      "134",
+      "13",
+      "234"
+    ],
+    "optionsZh": [
+      "1234",
+      "134",
+      "13",
+      "234"
+    ],
+    "correctIndex": 1,
+    "explanation": "continue skips printing when i is 2, but the loop continues with 3 and 4.",
+    "explanationZh": "i为2时跳过输出，循环继续处理3和4。",
+    "expectedOutput": "134"
+  },
+  {
+    "id": "control-6",
+    "topicId": "control",
+    "difficulty": "INTERMEDIATE",
+    "prompt": "What does this code print?",
+    "promptZh": "这段代码输出什么？",
+    "code": "int x = 3;\nwhile (x > 0) {\n    cout << x;\n    --x;\n}",
+    "options": [
+      "3210",
+      "123",
+      "321",
+      "333"
+    ],
+    "optionsZh": [
+      "3210",
+      "123",
+      "321",
+      "333"
+    ],
+    "correctIndex": 2,
+    "explanation": "The body runs for x equal to 3, 2 and 1. It stops before printing 0.",
+    "explanationZh": "循环体在x为3、2、1时执行，变为0后结束。",
+    "expectedOutput": "321"
+  },
+  {
+    "id": "functions-1",
+    "topicId": "functions",
+    "difficulty": "FOUNDATION",
+    "prompt": "What does this code print?",
+    "promptZh": "这段代码输出什么？",
+    "code": "int twice(int x) { return x * 2; }\nint main() { cout << twice(4); }",
+    "options": [
+      "4",
+      "6",
+      "8",
+      "16"
+    ],
+    "optionsZh": [
+      "4",
+      "6",
+      "8",
+      "16"
+    ],
+    "correctIndex": 2,
+    "explanation": "twice receives 4 and returns 4 multiplied by 2.",
+    "explanationZh": "twice接收4并返回4乘以2。",
+    "expectedOutput": "8"
+  },
+  {
+    "id": "functions-2",
+    "topicId": "functions",
+    "difficulty": "FOUNDATION",
+    "prompt": "Which keyword returns a result from a function?",
+    "promptZh": "哪个关键字从函数返回结果？",
+    "code": "",
+    "options": [
+      "return",
+      "break",
+      "continue",
+      "switch"
+    ],
+    "optionsZh": [
+      "return",
+      "break",
+      "continue",
+      "switch"
+    ],
+    "correctIndex": 0,
+    "explanation": "return ends the function call and can provide its result.",
+    "explanationZh": "return结束函数调用，并可提供返回结果。",
+    "expectedOutput": null
+  },
+  {
+    "id": "functions-3",
+    "topicId": "functions",
+    "difficulty": "FOUNDATION",
+    "prompt": "What does this code print?",
+    "promptZh": "这段代码输出什么？",
+    "code": "void change(int x) { x = 9; }\nint main() {\n    int value = 3;\n    change(value);\n    cout << value;\n}",
+    "options": [
+      "9",
+      "3",
+      "0",
+      "12"
+    ],
+    "optionsZh": [
+      "9",
+      "3",
+      "0",
+      "12"
+    ],
+    "correctIndex": 1,
+    "explanation": "The value parameter is a copy. Changing it leaves value unchanged.",
+    "explanationZh": "值参数是副本，修改它不会改变原变量value。",
+    "expectedOutput": "3"
+  },
+  {
+    "id": "functions-4",
+    "topicId": "functions",
+    "difficulty": "FOUNDATION",
+    "prompt": "Which prototype declares a function that returns int and takes two int arguments?",
+    "promptZh": "哪个原型声明了接收两个int参数并返回int的函数？",
+    "code": "",
+    "options": [
+      "int add(int a, int b);",
+      "void add(int a, int b);",
+      "int add();",
+      "double add(double a);"
+    ],
+    "optionsZh": [
+      "int add(int a, int b);",
+      "void add(int a, int b);",
+      "int add();",
+      "double add(double a);"
+    ],
+    "correctIndex": 0,
+    "explanation": "The return type is int and the parameter list contains two integers.",
+    "explanationZh": "返回类型为int，参数列表包含两个整数。",
+    "expectedOutput": null
+  },
+  {
+    "id": "functions-5",
+    "topicId": "functions",
+    "difficulty": "INTERMEDIATE",
+    "prompt": "What does this code print?",
+    "promptZh": "这段代码输出什么？",
+    "code": "void change(int& x) { x = 9; }\nint main() {\n    int value = 3;\n    change(value);\n    cout << value;\n}",
+    "options": [
+      "3",
+      "9",
+      "0",
+      "12"
+    ],
+    "optionsZh": [
+      "3",
+      "9",
+      "0",
+      "12"
+    ],
+    "correctIndex": 1,
+    "explanation": "The reference parameter refers to value, so assigning 9 changes the original.",
+    "explanationZh": "引用参数关联原变量value，赋值9会改变原值。",
+    "expectedOutput": "9"
+  },
+  {
+    "id": "functions-6",
+    "topicId": "functions",
+    "difficulty": "INTERMEDIATE",
+    "prompt": "What does this code print?",
+    "promptZh": "这段代码输出什么？",
+    "code": "int sumTo(int n) {\n    if (n == 0) return 0;\n    return n + sumTo(n - 1);\n}\nint main() { cout << sumTo(3); }",
+    "options": [
+      "3",
+      "5",
+      "6",
+      "9"
+    ],
+    "optionsZh": [
+      "3",
+      "5",
+      "6",
+      "9"
+    ],
+    "correctIndex": 2,
+    "explanation": "The recursive calls return 3 + 2 + 1 + 0.",
+    "explanationZh": "递归调用最终返回3+2+1+0。",
+    "expectedOutput": "6"
+  },
+  {
+    "id": "containers-1",
+    "topicId": "containers",
+    "difficulty": "FOUNDATION",
+    "prompt": "What does this code print?",
+    "promptZh": "这段代码输出什么？",
+    "code": "string word = \"code\";\ncout << word[1];",
+    "options": [
+      "c",
+      "o",
+      "d",
+      "e"
+    ],
+    "optionsZh": [
+      "c",
+      "o",
+      "d",
+      "e"
+    ],
+    "correctIndex": 1,
+    "explanation": "The first character has index 0, so index 1 is o.",
+    "explanationZh": "第一个字符下标为0，因此下标1对应o。",
+    "expectedOutput": "o"
+  },
+  {
+    "id": "containers-2",
+    "topicId": "containers",
+    "difficulty": "FOUNDATION",
+    "prompt": "What does this code print?",
+    "promptZh": "这段代码输出什么？",
+    "code": "vector<int> values{2, 4};\nvalues.push_back(6);\ncout << values.size();",
+    "options": [
+      "2",
+      "3",
+      "6",
+      "12"
+    ],
+    "optionsZh": [
+      "2",
+      "3",
+      "6",
+      "12"
+    ],
+    "correctIndex": 1,
+    "explanation": "push_back adds one element to the original two elements.",
+    "explanationZh": "push_back在原来两个元素之后再添加一个元素。",
+    "expectedOutput": "3"
+  },
+  {
+    "id": "containers-3",
+    "topicId": "containers",
+    "difficulty": "FOUNDATION",
+    "prompt": "What is the first valid index of a non-empty vector?",
+    "promptZh": "非空vector的第一个有效下标是什么？",
+    "code": "",
+    "options": [
+      "0",
+      "1",
+      "-1",
+      "size()"
+    ],
+    "optionsZh": [
+      "0",
+      "1",
+      "-1",
+      "size()"
+    ],
+    "correctIndex": 0,
+    "explanation": "Standard C++ sequence indexing starts at zero.",
+    "explanationZh": "C++标准序列的下标从0开始。",
+    "expectedOutput": null
+  },
+  {
+    "id": "containers-4",
+    "topicId": "containers",
+    "difficulty": "FOUNDATION",
+    "prompt": "What does this code print?",
+    "promptZh": "这段代码输出什么？",
+    "code": "vector<int> values{3, 5, 7};\nint total = 0;\nfor (int value : values) total += value;\ncout << total;",
+    "options": [
+      "3",
+      "12",
+      "15",
+      "357"
+    ],
+    "optionsZh": [
+      "3",
+      "12",
+      "15",
+      "357"
+    ],
+    "correctIndex": 2,
+    "explanation": "The range loop adds each element: 3 + 5 + 7.",
+    "explanationZh": "范围for循环依次累加3、5、7。",
+    "expectedOutput": "15"
+  },
+  {
+    "id": "containers-5",
+    "topicId": "containers",
+    "difficulty": "INTERMEDIATE",
+    "prompt": "Which access performs a bounds check and throws when the index is invalid?",
+    "promptZh": "哪个访问方式会检查边界并在下标无效时抛出异常？",
+    "code": "vector<int> values{2, 4};",
+    "options": [
+      "values.at(5)",
+      "values[5]",
+      "values.data()[5]",
+      "*(values.data() + 5)"
+    ],
+    "optionsZh": [
+      "values.at(5)",
+      "values[5]",
+      "values.data()[5]",
+      "*(values.data() + 5)"
+    ],
+    "correctIndex": 0,
+    "explanation": "at() checks the index and throws std::out_of_range for this access.",
+    "explanationZh": "at()会检查下标，此访问会抛出std::out_of_range。",
+    "expectedOutput": null
+  },
+  {
+    "id": "containers-6",
+    "topicId": "containers",
+    "difficulty": "INTERMEDIATE",
+    "prompt": "What can happen to pointers to vector elements after reallocation?",
+    "promptZh": "vector重新分配内存后，指向原元素的指针可能怎样？",
+    "code": "",
+    "options": [
+      "They can become invalid",
+      "They always stay valid",
+      "They become nullptr automatically",
+      "They become iterators"
+    ],
+    "optionsZh": [
+      "可能失效",
+      "始终有效",
+      "自动变成nullptr",
+      "变成迭代器"
+    ],
+    "correctIndex": 0,
+    "explanation": "Reallocation moves storage and invalidates pointers and references to the previous elements.",
+    "explanationZh": "重新分配内存会使指向原元素的指针和引用失效。",
+    "expectedOutput": null
+  },
+  {
+    "id": "pointers-1",
+    "topicId": "pointers",
+    "difficulty": "FOUNDATION",
+    "prompt": "What does this code print?",
+    "promptZh": "这段代码输出什么？",
+    "code": "int value = 10;\nint* pointer = &value;\ncout << *pointer;",
+    "options": [
+      "10",
+      "0",
+      "1",
+      "nullptr"
+    ],
+    "optionsZh": [
+      "10",
+      "0",
+      "1",
+      "nullptr"
+    ],
+    "correctIndex": 0,
+    "explanation": "The pointer stores the address of value. Dereferencing reads the stored value 10.",
+    "explanationZh": "指针存储value的地址，解引用读取到数值10。",
+    "expectedOutput": "10"
+  },
+  {
+    "id": "pointers-2",
+    "topicId": "pointers",
+    "difficulty": "FOUNDATION",
+    "prompt": "Which expression obtains the address of value?",
+    "promptZh": "哪个表达式取得value的地址？",
+    "code": "int value = 10;",
+    "options": [
+      "&value",
+      "*value",
+      "value++",
+      "sizeof(value)"
+    ],
+    "optionsZh": [
+      "&value",
+      "*value",
+      "value++",
+      "sizeof(value)"
+    ],
+    "correctIndex": 0,
+    "explanation": "The address-of operator & obtains an object’s address.",
+    "explanationZh": "取地址运算符&获得对象的地址。",
+    "expectedOutput": null
+  },
+  {
+    "id": "pointers-3",
+    "topicId": "pointers",
+    "difficulty": "FOUNDATION",
+    "prompt": "What does this code print?",
+    "promptZh": "这段代码输出什么？",
+    "code": "int value = 5;\nint* pointer = &value;\n*pointer = 8;\ncout << value;",
+    "options": [
+      "5",
+      "8",
+      "0",
+      "13"
+    ],
+    "optionsZh": [
+      "5",
+      "8",
+      "0",
+      "13"
+    ],
+    "correctIndex": 1,
+    "explanation": "Assigning through the valid pointer changes value itself.",
+    "explanationZh": "通过有效指针赋值会直接改变value。",
+    "expectedOutput": "8"
+  },
+  {
+    "id": "pointers-4",
+    "topicId": "pointers",
+    "difficulty": "FOUNDATION",
+    "prompt": "What should a program check before dereferencing a possibly null pointer?",
+    "promptZh": "对可能为空的指针解引用前应该检查什么？",
+    "code": "",
+    "options": [
+      "That the pointer is valid and non-null",
+      "That its name starts with p",
+      "That it is declared const",
+      "That it has been printed"
+    ],
+    "optionsZh": [
+      "指针有效且非空",
+      "变量名以p开头",
+      "声明为const",
+      "已经输出过指针"
+    ],
+    "correctIndex": 0,
+    "explanation": "A null pointer does not point to an object. Non-null alone also does not prove the object is still alive.",
+    "explanationZh": "空指针不指向对象；即使非空，也仍需保证对象处于有效生命周期内。",
+    "expectedOutput": null
+  },
+  {
+    "id": "pointers-5",
+    "topicId": "pointers",
+    "difficulty": "INTERMEDIATE",
+    "prompt": "What does this code print?",
+    "promptZh": "这段代码输出什么？",
+    "code": "int a = 2; int b = 7;\nint* pointer = &a;\npointer = &b;\n*pointer = 9;\ncout << a << \",\" << b;",
+    "options": [
+      "2,9",
+      "9,7",
+      "9,9",
+      "2,7"
+    ],
+    "optionsZh": [
+      "2,9",
+      "9,7",
+      "9,9",
+      "2,7"
+    ],
+    "correctIndex": 0,
+    "explanation": "The pointer is reassigned to b before dereferencing. a remains 2.",
+    "explanationZh": "先将指针改为指向b，再通过它赋值；a仍为2。",
+    "expectedOutput": "2,9"
+  },
+  {
+    "id": "pointers-6",
+    "topicId": "pointers",
+    "difficulty": "INTERMEDIATE",
+    "prompt": "What does this code print?",
+    "promptZh": "这段代码输出什么？",
+    "code": "int value = 4;\nint& alias = value;\nalias += 2;\ncout << value;",
+    "options": [
+      "4",
+      "2",
+      "6",
+      "8"
+    ],
+    "optionsZh": [
+      "4",
+      "2",
+      "6",
+      "8"
+    ],
+    "correctIndex": 2,
+    "explanation": "alias is a reference to value, so adding through alias changes value to 6.",
+    "explanationZh": "alias是value的引用，通过alias增加2会使value变为6。",
+    "expectedOutput": "6"
+  },
+  {
+    "id": "objects-1",
+    "topicId": "objects",
+    "difficulty": "FOUNDATION",
+    "prompt": "What is an object?",
+    "promptZh": "什么是对象？",
+    "code": "",
+    "options": [
+      "An instance of a type",
+      "Only a function name",
+      "A preprocessor directive",
+      "Only a source file"
+    ],
+    "optionsZh": [
+      "某种类型的实例",
+      "仅仅是函数名",
+      "预处理指令",
+      "仅仅是源文件"
+    ],
+    "correctIndex": 0,
+    "explanation": "A class defines a type. An object is an instance with its own lifetime and state.",
+    "explanationZh": "类定义一种类型，对象是具有自身生命周期和状态的实例。",
+    "expectedOutput": null
+  },
+  {
+    "id": "objects-2",
+    "topicId": "objects",
+    "difficulty": "FOUNDATION",
+    "prompt": "What is the main role of a constructor?",
+    "promptZh": "构造函数的主要作用是什么？",
+    "code": "",
+    "options": [
+      "Initialise a new object",
+      "Return a pointer every time",
+      "Delete the source code",
+      "Run only at program exit"
+    ],
+    "optionsZh": [
+      "初始化新对象",
+      "每次都返回指针",
+      "删除源代码",
+      "仅在程序退出时运行"
+    ],
+    "correctIndex": 0,
+    "explanation": "A constructor establishes the initial state of a new object.",
+    "explanationZh": "构造函数建立新对象的初始状态。",
+    "expectedOutput": null
+  },
+  {
+    "id": "objects-3",
+    "topicId": "objects",
+    "difficulty": "FOUNDATION",
+    "prompt": "What is the default member access in a class?",
+    "promptZh": "class中成员默认的访问权限是什么？",
+    "code": "class Score { int value; };",
+    "options": [
+      "private",
+      "public",
+      "protected",
+      "global"
+    ],
+    "optionsZh": [
+      "private",
+      "public",
+      "protected",
+      "global"
+    ],
+    "correctIndex": 0,
+    "explanation": "class members are private by default. struct members are public by default.",
+    "explanationZh": "class成员默认private，struct成员默认public。",
+    "expectedOutput": null
+  },
+  {
+    "id": "objects-4",
+    "topicId": "objects",
+    "difficulty": "FOUNDATION",
+    "prompt": "Which expression calls get() on the object score?",
+    "promptZh": "哪个表达式调用对象score的get()函数？",
+    "code": "",
+    "options": [
+      "score.get()",
+      "score->get()",
+      "get.score()",
+      "score::get()"
+    ],
+    "optionsZh": [
+      "score.get()",
+      "score->get()",
+      "get.score()",
+      "score::get()"
+    ],
+    "correctIndex": 0,
+    "explanation": "Use dot notation to access a member through an ordinary object.",
+    "explanationZh": "通过普通对象访问成员时使用点运算符。",
+    "expectedOutput": null
+  },
+  {
+    "id": "objects-5",
+    "topicId": "objects",
+    "difficulty": "INTERMEDIATE",
+    "prompt": "What does this code print?",
+    "promptZh": "这段代码输出什么？",
+    "code": "struct Score { int value; };\nint main() {\n    Score a{3};\n    Score b = a;\n    b.value = 8;\n    cout << a.value;\n}",
+    "options": [
+      "3",
+      "8",
+      "0",
+      "11"
+    ],
+    "optionsZh": [
+      "3",
+      "8",
+      "0",
+      "11"
+    ],
+    "correctIndex": 0,
+    "explanation": "This simple struct copy has its own int member. Changing b does not change a.",
+    "explanationZh": "这个简单结构体的副本拥有独立的int成员，修改b不影响a。",
+    "expectedOutput": "3"
+  },
+  {
+    "id": "objects-6",
+    "topicId": "objects",
+    "difficulty": "INTERMEDIATE",
+    "prompt": "What does const mean after a member function’s parameter list?",
+    "promptZh": "成员函数参数列表后的const表示什么？",
+    "code": "int get() const;",
+    "options": [
+      "It cannot modify ordinary data members through this object",
+      "The function can never be called",
+      "All arguments must be pointers",
+      "The return value is always zero"
+    ],
+    "optionsZh": [
+      "不能通过当前对象修改普通数据成员",
+      "该函数不能被调用",
+      "所有参数必须是指针",
+      "返回值总是0"
+    ],
+    "correctIndex": 0,
+    "explanation": "A const member function cannot modify non-mutable data members through its this object.",
+    "explanationZh": "const成员函数不能通过this对象修改非mutable数据成员。",
+    "expectedOutput": null
+  }
+]
