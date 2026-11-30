@@ -1,0 +1,169 @@
+{
+  "checked_at_utc": "2026-11-19T08:53:09.406670+00:00",
+  "environment": {
+    "gradle": "8.13",
+    "jdk": "Azul Zulu 21.0.13.1",
+    "android_gradle_plugin": "8.13.2",
+    "kotlin": "2.0.21",
+    "compile_sdk": 36,
+    "robolectric_sdk": 35
+  },
+  "gradle_tasks": [
+    ":app:assembleDebug",
+    ":app:testDebugUnitTest",
+    ":app:lintDebug",
+    ":app:assembleDebugAndroidTest"
+  ],
+  "build_result": "BUILD SUCCESSFUL",
+  "suites": [
+    {
+      "name": "au.edu.jcu.cppsteps.ChallengeSourceTest",
+      "tests": 5,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.517,
+      "cases": [
+        {
+          "name": "missingOrUnavailableServiceIsReported",
+          "passed": true
+        },
+        {
+          "name": "rateLimitsHaveSpecificError",
+          "passed": true
+        },
+        {
+          "name": "rejectsBlankOrHtmlResponses",
+          "passed": true
+        },
+        {
+          "name": "downloadsRealServicePathAndRetainsSourceAttribution",
+          "passed": true
+        },
+        {
+          "name": "boundsBothKnownAndChunkedPayloads",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "au.edu.jcu.cppsteps.ComposeFlowTest",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 12.799,
+      "cases": [
+        {
+          "name": "canSubmitSeeExplanationAndFinishIntoStatistics",
+          "passed": true
+        },
+        {
+          "name": "tabsOpenLessonsAndLanguageChangesImmediately",
+          "passed": true
+        },
+        {
+          "name": "deletingHistoryNeedsConfirmationAndClearsAnswers",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "au.edu.jcu.cppsteps.LearningRulesTest",
+      "tests": 8,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.058,
+      "cases": [
+        {
+          "name": "latestAttemptResolvesMistakeEvenWhenTimestampsTieOrGoBackwards",
+          "passed": true
+        },
+        {
+          "name": "topicPracticeUsesRequestedDifficultyAndNeverDuplicatesQuestions",
+          "passed": true
+        },
+        {
+          "name": "answerValidationRejectsInvalidIndexAndChecksCorrectOption",
+          "passed": true
+        },
+        {
+          "name": "initialAccuracyIsUndefinedAndCompletedCountExcludesUnfinishedSessions",
+          "passed": true
+        },
+        {
+          "name": "reviewingWithoutMistakesReturnsNoQuestions",
+          "passed": true
+        },
+        {
+          "name": "reviewFindsUnresolvedMistakesAcrossDifficultyLevels",
+          "passed": true
+        },
+        {
+          "name": "invalidQuestionCannotBeSeeded",
+          "passed": true
+        },
+        {
+          "name": "originalBankHasBilingualValidatedQuestionsForEveryTopic",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "au.edu.jcu.cppsteps.PreferenceStoreTest",
+      "tests": 1,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 2.95,
+      "cases": [
+        {
+          "name": "languageDifficultyCountAndThemeAreReadBackByAnotherStoreFacade",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "au.edu.jcu.cppsteps.RepositoryTest",
+      "tests": 7,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 1.139,
+      "cases": [
+        {
+          "name": "correctingMistakeRemovesItFromNextReview",
+          "passed": true
+        },
+        {
+          "name": "cannotSkipUnansweredQuestion",
+          "passed": true
+        },
+        {
+          "name": "failedRefreshRetainsSavedChallengeAndClearProgressRetainsCurriculum",
+          "passed": true
+        },
+        {
+          "name": "fileDatabaseReopensWithAnswersAndCurrentPositionIntact",
+          "passed": true
+        },
+        {
+          "name": "wrongQuestionAndInvalidOptionCannotChangeProgress",
+          "passed": true
+        },
+        {
+          "name": "abandonedSessionKeepsSubmittedStatisticsAndAllowsNewSession",
+          "passed": true
+        },
+        {
+          "name": "duplicateStartAndSubmitKeepOneSessionAndFirstAnswer",
+          "passed": true
+        }
+      ]
+    }
+  ],
+  "lint_issues": [],
+  "device_tests_run": false,
+  "debug_apk_sha256": "4015d02e480de9ba2402d63da89a2d39ab4d54a67ac2fad8416dc2f1bba76aa2"
+}

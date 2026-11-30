@@ -1,0 +1,47 @@
+{
+  "checked_at_utc": "2026-11-19T08:37:06.005770+00:00",
+  "results": [
+    {
+      "slug": "hello-world",
+      "status": 200,
+      "bytes": 566,
+      "valid": true,
+      "url": "https://raw.githubusercontent.com/exercism/cpp/main/exercises/practice/hello-world/.docs/instructions.md"
+    },
+    {
+      "slug": "leap",
+      "status": 200,
+      "bytes": 79,
+      "valid": true,
+      "url": "https://raw.githubusercontent.com/exercism/cpp/main/exercises/practice/leap/.docs/instructions.md"
+    },
+    {
+      "slug": "difference-of-squares",
+      "status": 200,
+      "bytes": 697,
+      "valid": true,
+      "url": "https://raw.githubusercontent.com/exercism/cpp/main/exercises/practice/difference-of-squares/.docs/instructions.md"
+    },
+    {
+      "slug": "reverse-string",
+      "status": 200,
+      "bytes": 184,
+      "valid": true,
+      "url": "https://raw.githubusercontent.com/exercism/cpp/main/exercises/practice/reverse-string/.docs/instructions.md"
+    },
+    {
+      "slug": "simple-linked-list",
+      "status": 200,
+      "bytes": 873,
+      "valid": true,
+      "url": "https://raw.githubusercontent.com/exercism/cpp/main/exercises/practice/simple-linked-list/.docs/instructions.md"
+    },
+    {
+      "slug": "grade-school",
+      "status": 200,
+      "bytes": 1028,
+      "valid": true,
+      "url": "https://raw.githubusercontent.com/exercism/cpp/main/exercises/practice/grade-school/.docs/instructions.md"
+    }
+  ]
+}
